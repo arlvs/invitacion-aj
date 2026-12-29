@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Álvaro &amp; Yeni — Nuestra Boda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sobre inicial interactivo -->
+  <div class="envelope-overlay" id="envelopeOverlay" aria-label="Sobre de invitación">
+    <div class="envelope-card">
+      <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+      <!-- Rama botánica superior derecha en el sobre -->
+      <svg class="botanical botanical--env-tr sway-slow" viewBox="0 0 180 120" fill="none" aria-hidden="true">
+        <path d="M175 10 C130 28, 86 58, 28 106" stroke="#b9935a" stroke-width="1.6" stroke-linecap="round" />
+        <ellipse cx="142" cy="24" rx="14" ry="6" transform="rotate(-24 142 24)" fill="#d9c39b" opacity=".82" />
+        <ellipse cx="118" cy="44" rx="16" ry="6.5" transform="rotate(-58 118 44)" fill="#c9ae7d" opacity=".78" />
+        <ellipse cx="96" cy="52" rx="15" ry="6" transform="rotate(-14 96 52)" fill="#e2d1b3" opacity=".82" />
+        <ellipse cx="72" cy="76" rx="15" ry="6" transform="rotate(-62 72 76)" fill="#c9ae7d" opacity=".75" />
+        <ellipse cx="48" cy="84" rx="13" ry="5.2" transform="rotate(-18 48 84)" fill="#d9c39b" opacity=".8" />
+      </svg>
+
+      <div class="envelope-names">
+        <span>Álvaro</span>
+        <span class="amp">&amp;</span>
+        <span>Yeni</span>
+      </div>
+
+      <div class="envelope-geometry" aria-hidden="true">
+        <div class="flap-left"></div>
+        <div class="flap-right"></div>
+        <div class="flap-top"></div>
+        <button class="wax-seal" id="openEnvelopeBtn" type="button" aria-label="Abrir invitación y reproducir música">
+          <svg viewBox="0 0 64 64" width="46" height="46" fill="none">
+            <circle cx="32" cy="32" r="26" stroke="#5b3b10" stroke-width="1.4" stroke-dasharray="3 3" />
+            <path d="M32 49V16M32 25c-6 0-10-4-11-9 6 0 10 3 11 9zm0 8c6 0 10-4 11-9-6 0-10 3-11 9zm0 8c-5 0-9-3-10-8 5 0 9 3 10 8z" stroke="#5b3b10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </button>
+      </div>
+
+      <p class="envelope-hint">
+        Tenemos una noticia…<br />
+        <strong>¡Pulsa el sello para abrir!</strong>
+      </p>
+    </div>
+  </div>
+
+  <!-- Invitación principal -->
+  <main class="invite-shell" id="inviteShell">
+    <!-- 1. Portada principal con foto grande y corte orgánico inferior -->
+    <section class="hero-photo-wrap">
+      <img class="hero-photo" id="heroPhoto" src="img/portada.jpg" alt="Portada Álvaro y Yeni" />
+      <div class="hero-vignette" aria-hidden="true"></div>
+      <div class="hero-caption">
+        <span class="hero-eyebrow">¡Nos Casamos!</span>
+        <h1 class="hero-names">Álvaro &amp; Yeni</h1>
+      </div>
+
+      <!-- Corte rasgado orgánico SVG (con capa de fibra/sombra) -->
+      <svg class="torn-edge torn-edge--bottom" viewBox="0 0 440 44" preserveAspectRatio="none" aria-hidden="true">
+        <path class="torn-shadow" d="M0,18 C18,12 34,26 56,19 C78,12 96,24 118,15 C140,6 164,22 188,16 C212,10 232,26 256,18 C280,10 302,22 326,14 C350,6 376,24 402,17 C418,13 430,20 440,16 L440,44 L0,44 Z" />
+        <path class="torn-paper" d="M0,22 C18,16 34,30 56,23 C78,16 96,28 118,19 C140,10 164,26 188,20 C212,14 232,30 256,22 C280,14 302,26 326,18 C350,10 376,28 402,21 C418,17 430,24 440,20 L440,44 L0,44 Z" />
+      </svg>
+    </section>
+
+    <!-- 2. Versículo y Bendición de padres -->
+    <section class="section paper reveal">
+      <svg class="botanical botanical--tr sway-a" viewBox="0 0 180 120" fill="none" aria-hidden="true">
+        <path d="M175 12 C128 30, 82 60, 22 108" stroke="#b9935a" stroke-width="1.6" stroke-linecap="round" />
+        <ellipse cx="144" cy="24" rx="14" ry="6" transform="rotate(-24 144 24)" fill="#d8c094" opacity=".9" />
+        <ellipse cx="120" cy="44" rx="16" ry="6.5" transform="rotate(-58 120 44)" fill="#c7ab76" opacity=".82" />
+        <ellipse cx="96" cy="52" rx="15" ry="6" transform="rotate(-14 96 52)" fill="#e3d3b6" opacity=".88" />
+        <ellipse cx="72" cy="76" rx="15" ry="6" transform="rotate(-62 72 76)" fill="#c7ab76" opacity=".8" />
+        <ellipse cx="48" cy="84" rx="13" ry="5.2" transform="rotate(-18 48 84)" fill="#d8c094" opacity=".85" />
+      </svg>
+
+      <p class="verse reveal-item">
+        “Las muchas aguas no podrán apagar el amor, ni los ahogarán los ríos.”
+        <span>— Cantares 8:7</span>
+      </p>
+
+      <p class="eyebrow reveal-item">Con la bendición de nuestros padres</p>
+
+      <div class="parents-grid reveal-item">
+        <div class="parents-box">
+          <strong>Padres del novio</strong>
+          <span>Raúl Laura Quenallata</span>
+          <span>Blanca Vergara Suca</span>
+        </div>
+        <div class="parents-box">
+          <strong>Padres de la novia</strong>
+          <span>Fernando</span>
+          <span>Rosy</span>
+        </div>
+      </div>
+
+      <p class="lead reveal-item">
+        Queremos que sean testigos de nuestro amor acompañándonos en este día tan especial.
+      </p>
+
+      <svg class="botanical botanical--bl sway-b" viewBox="0 0 160 110" fill="none" aria-hidden="true">
+        <path d="M8 102 C48 76, 86 50, 146 14" stroke="#b9935a" stroke-width="1.6" stroke-linecap="round" />
+        <ellipse cx="38" cy="82" rx="13" ry="5.5" transform="rotate(-24 38 82)" fill="#d8c094" opacity=".88" />
+        <ellipse cx="58" cy="64" rx="14" ry="6" transform="rotate(28 58 64)" fill="#c7ab76" opacity=".82" />
+        <ellipse cx="86" cy="50" rx="14" ry="5.5" transform="rotate(-22 86 50)" fill="#e3d3b6" opacity=".88" />
+        <ellipse cx="110" cy="34" rx="13" ry="5.5" transform="rotate(24 110 34)" fill="#c7ab76" opacity=".8" />
+      </svg>
+    </section>
+
+    <!-- Transición orgánica hacia VINO -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-paper-bg" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow" d="M0,26 C22,12 44,32 70,22 C98,10 124,34 154,20 C184,8 212,30 242,18 C272,6 300,32 332,20 C362,10 390,28 418,18 C428,14 435,19 440,17 L440,48 L0,48 Z" />
+        <path class="fill-wine" d="M0,30 C22,16 44,36 70,26 C98,14 124,38 154,24 C184,12 212,34 242,22 C272,10 300,36 332,24 C362,14 390,32 418,22 C428,18 435,23 440,21 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 3. Fecha y Cuenta regresiva -->
+    <section class="section wine reveal">
+      <svg class="botanical botanical--tl-light sway-b" viewBox="0 0 160 110" fill="none" aria-hidden="true">
+        <path d="M6 12 C46 32, 86 58, 138 96" stroke="#e8d4ad" stroke-width="1.5" stroke-linecap="round" />
+        <ellipse cx="38" cy="26" rx="13" ry="5.5" transform="rotate(24 38 26)" fill="#e8d4ad" opacity=".7" />
+        <ellipse cx="64" cy="48" rx="14" ry="6" transform="rotate(-16 64 48)" fill="#cfa15a" opacity=".68" />
+        <ellipse cx="92" cy="64" rx="13" ry="5.5" transform="rotate(26 92 64)" fill="#e8d4ad" opacity=".62" />
+      </svg>
+
+      <h2 class="script-title light reveal-item">Nos vemos en</h2>
+      <p class="date-label reveal-item">Sábado · 09 de enero de 2027 · 10:00 AM</p>
+
+      <div class="countdown reveal-item" id="countdown" aria-live="polite">
+        <div><span id="cd-days">--</span><small>Días</small></div>
+        <div><span id="cd-hours">--</span><small>Horas</small></div>
+        <div><span id="cd-mins">--</span><small>Mins</small></div>
+        <div><span id="cd-secs">--</span><small>Segs</small></div>
+      </div>
+    </section>
+
+    <!-- Transición orgánica hacia PAPEL -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-wine-dark" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow-dark" d="M0,20 C28,32 54,10 84,22 C112,34 140,12 170,26 C202,38 232,12 264,24 C296,36 326,14 358,25 C388,36 414,16 440,24 L440,48 L0,48 Z" />
+        <path class="fill-paper-bg" d="M0,24 C28,36 54,14 84,26 C112,38 140,16 170,30 C202,42 232,16 264,28 C296,40 326,18 358,29 C388,40 414,20 440,28 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 4. Padrinos -->
+    <section class="section paper reveal">
+      <h2 class="script-title reveal-item">Nuestros Padrinos</h2>
+      <p class="eyebrow reveal-item">Acompañan nuestro hogar</p>
+
+      <div class="sponsors-list">
+        <article class="sponsor-card reveal-item">
+          <h3>Consejeros</h3>
+          <p>Rolando Vergara Suca &amp; Ana Rebeca Alarcón</p>
+        </article>
+        <article class="sponsor-card reveal-item">
+          <h3>Padrinos de torta</h3>
+          <p>Edgar Bravo Huanca &amp; Bertha Cantuta de Bravo</p>
+        </article>
+        <article class="sponsor-card reveal-item">
+          <h3>Padrinos de conteo</h3>
+          <p>Javier Tarqui Acarapi &amp; Nora Alanoca Quijo</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Transición orgánica hacia VINO -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-paper-bg" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow" d="M0,24 C30,10 56,30 88,18 C120,6 148,30 182,19 C214,8 244,32 276,20 C310,8 338,28 370,18 C400,8 422,26 440,18 L440,48 L0,48 Z" />
+        <path class="fill-wine" d="M0,28 C30,14 56,34 88,22 C120,10 148,34 182,23 C214,12 244,36 276,24 C310,12 338,32 370,22 C400,12 422,30 440,22 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 5. Ubicaciones -->
+    <section class="section wine reveal">
+      <h2 class="script-title light reveal-item">Ubicaciones</h2>
+
+      <div class="venue-block reveal-item">
+        <p class="eyebrow light">Ceremonia Religiosa · 10:00 AM</p>
+        <h3>Iglesia El Shadday</h3>
+        <a class="btn btn-gold" href="https://maps.app.goo.gl/Kr9vQ8Gsj4VMLUbX9" target="_blank" rel="noopener">
+          Ver ubicación de la iglesia
+        </a>
+      </div>
+
+      <div class="divider" aria-hidden="true"></div>
+
+      <div class="venue-block reveal-item">
+        <p class="eyebrow light">Recepción · Por la tarde (14:00)</p>
+        <h3>Salón de Eventos Platino</h3>
+        <a class="btn btn-gold" href="https://maps.app.goo.gl/22XYshwX7uo1a1jw7" target="_blank" rel="noopener">
+          Ver ubicación del salón
+        </a>
+      </div>
+    </section>
+
+    <!-- Transición orgánica hacia PAPEL -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-wine-dark" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow-dark" d="M0,22 C24,34 52,12 80,24 C110,36 142,10 174,24 C206,38 234,14 266,26 C298,38 330,12 364,24 C394,34 418,16 440,22 L440,48 L0,48 Z" />
+        <path class="fill-paper-bg" d="M0,26 C24,38 52,16 80,28 C110,40 142,14 174,28 C206,42 234,18 266,30 C298,42 330,16 364,28 C394,38 418,20 440,26 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 6. Itinerario -->
+    <section class="section paper reveal">
+      <svg class="botanical botanical--tr sway-a" viewBox="0 0 160 110" fill="none" aria-hidden="true">
+        <path d="M154 12 C112 30, 74 56, 20 96" stroke="#b9935a" stroke-width="1.5" stroke-linecap="round" />
+        <ellipse cx="126" cy="24" rx="13" ry="5.5" transform="rotate(-24 126 24)" fill="#d8c094" opacity=".82" />
+        <ellipse cx="98" cy="44" rx="14" ry="6" transform="rotate(-56 98 44)" fill="#c7ab76" opacity=".76" />
+        <ellipse cx="70" cy="60" rx="13" ry="5.5" transform="rotate(-16 70 60)" fill="#e3d3b6" opacity=".8" />
+      </svg>
+
+      <h2 class="script-title reveal-item">Itinerario</h2>
+      <p class="eyebrow reveal-item">El gran día paso a paso</p>
+
+      <ul class="timeline">
+        <li class="reveal-item">
+          <span class="time">10:00 AM</span>
+          <strong>Boda en la Iglesia</strong>
+          <p>Ceremonia en la Iglesia El Shadday.</p>
+        </li>
+        <li class="reveal-item">
+          <span class="time">14:00</span>
+          <strong>Recepción en el Salón</strong>
+          <p>Encuentro por la tarde en el Salón de Eventos Platino.</p>
+        </li>
+        <li class="reveal-item">
+          <span class="time">19:00</span>
+          <strong>Reparto de la comida</strong>
+          <p>Cena y celebración compartida.</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Transición orgánica hacia VINO -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-paper-bg" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow" d="M0,26 C26,12 52,32 82,20 C112,8 142,32 174,18 C206,6 236,30 268,18 C300,8 332,32 364,20 C392,10 418,26 440,18 L440,48 L0,48 Z" />
+        <path class="fill-wine" d="M0,30 C26,16 52,36 82,24 C112,12 142,36 174,22 C206,10 236,34 268,22 C300,12 332,36 364,24 C392,14 418,30 440,22 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 7. Galería interactiva -->
+    <section class="section wine reveal">
+      <h2 class="script-title light reveal-item">Nuestros Momentos</h2>
+      <p class="eyebrow light reveal-item">Toca cualquier foto para ampliar</p>
+
+      <div class="gallery-grid" id="galleryGrid">
+        <button class="gallery-thumb wide reveal-item" type="button" data-src="img/portada.jpg" data-caption="Portada — Álvaro &amp; Yeni">
+          <img src="img/portada.jpg" alt="Portada" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/ia1.jpg" data-caption="Recuerdo 1">
+          <img src="img/ia1.jpg" alt="Recuerdo 1" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/ia2.jpg" data-caption="Recuerdo 2">
+          <img src="img/ia2.jpg" alt="Recuerdo 2" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/ia3.jpg" data-caption="Recuerdo 3">
+          <img src="img/ia3.jpg" alt="Recuerdo 3" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/ia4.jpg" data-caption="Recuerdo 4">
+          <img src="img/ia4.jpg" alt="Recuerdo 4" loading="lazy" />
+        </button>
+        <button class="gallery-thumb wide reveal-item" type="button" data-src="img/ia5.jpg" data-caption="Luces y celebración">
+          <img src="img/ia5.jpg" alt="Recuerdo 5" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom1.jpg" data-caption="Momento 1">
+          <img src="img/mom1.jpg" alt="Momento 1" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom2.jpg" data-caption="Momento 2">
+          <img src="img/mom2.jpg" alt="Momento 2" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom3.jpg" data-caption="Momento 3">
+          <img src="img/mom3.jpg" alt="Momento 3" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom4.jpg" data-caption="Momento 4">
+          <img src="img/mom4.jpg" alt="Momento 4" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom5.jpg" data-caption="Momento 5">
+          <img src="img/mom5.jpg" alt="Momento 5" loading="lazy" />
+        </button>
+        <button class="gallery-thumb reveal-item" type="button" data-src="img/mom6.jpg" data-caption="Momento 6">
+          <img src="img/mom6.jpg" alt="Momento 6" loading="lazy" />
+        </button>
+      </div>
+    </section>
+
+    <!-- Transición orgánica hacia PAPEL -->
+    <div class="torn-divider">
+      <svg viewBox="0 0 440 48" preserveAspectRatio="none" aria-hidden="true">
+        <path class="fill-wine-dark" d="M0,0 L440,0 L440,48 L0,48 Z" />
+        <path class="torn-shadow-dark" d="M0,20 C26,34 54,10 86,24 C116,36 146,12 178,24 C210,36 240,12 272,24 C304,36 334,12 366,24 C394,34 418,16 440,24 L440,48 L0,48 Z" />
+        <path class="fill-paper-bg" d="M0,24 C26,38 54,14 86,28 C116,40 146,16 178,28 C210,40 240,16 272,28 C304,40 334,16 366,28 C394,38 418,20 440,28 L440,48 L0,48 Z" />
+      </svg>
+    </div>
+
+    <!-- 8. Información y Confirmación por WhatsApp -->
+    <section class="section paper reveal">
+      <h2 class="script-title reveal-item">Información y Confirmación</h2>
+      <p class="lead reveal-item">
+        ¿Tienes consultas o deseas confirmar tu asistencia? Escríbenos directamente:
+      </p>
+
+      <div class="whatsapp-actions reveal-item">
+        <a
+          class="btn btn-wine"
+          href="https://wa.me/59160127499?text=Hola%2C%20queremos%20informaci%C3%B3n%20y%20confirmar%20asistencia%20a%20la%20boda%20de%20%C3%81lvaro%20y%20Yeni."
+          target="_blank"
+          rel="noopener"
+        >
+          WhatsApp +591 60127499
+        </a>
+        <a
+          class="btn btn-outline"
+          href="https://wa.me/59161124602?text=Hola%2C%20queremos%20informaci%C3%B3n%20y%20confirmar%20asistencia%20a%20la%20boda%20de%20%C3%81lvaro%20y%20Yeni."
+          target="_blank"
+          rel="noopener"
+        >
+          WhatsApp +591 61124602
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Único botón flotante: música -->
+  <button class="fab" id="musicFab" type="button" aria-label="Pausar o reproducir música" title="Música">
+    🔊
+  </button>
+
+  <!-- Lightbox de galería -->
+  <div class="modal" id="photoModal" hidden>
+    <div class="modal-card photo-modal-card">
+      <button class="modal-close" id="closePhotoModal" type="button" aria-label="Cerrar">✕</button>
+      <img id="photoModalImg" src="" alt="" />
+      <p id="photoModalCaption"></p>
+      <div class="modal-nav">
+        <button class="btn btn-outline" id="prevPhotoBtn" type="button">← Anterior</button>
+        <button class="btn btn-wine" id="nextPhotoBtn" type="button">Siguiente →</button>
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgSound" src="src/sound.m4a" loop preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
